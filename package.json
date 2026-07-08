@@ -1,0 +1,10 @@
+{
+  "name": "jules-persist-7c",
+  "version": "1.0.0",
+  "description": "A small LRU cache utility.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "license": "MIT"
+}
