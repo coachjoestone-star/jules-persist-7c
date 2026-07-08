@@ -10,3 +10,7 @@ This file documents conventions for contributors and coding agents working in th
 ## Testing
 - Run `npm test` before opening a pull request.
 - Every behavioral change to `index.js` should have a matching assertion in `test.js`.
+
+## Build provenance
+- Use secure, automated systems for build provenance (e.g., GitHub Actions attestations).
+- Never include scripts that perform automated repository modifications or credential handling in `package.json` lifecycle hooks.
